@@ -2,7 +2,7 @@
 
 
 Versions des logiciels utilisés à chaque stack:
-React: version 19
+ - React: version 19
 
-SpringBoot: 3.4.2
-MariaDB: version 11.7
+- SpringBoot: version 3.4.2
+- MariaDB: version 11.7
